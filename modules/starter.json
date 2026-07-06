@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": "med-starter-word-choice",
+  "title": "Starter — Medical Word Choice",
+  "description": "A sample module: choosing the right medical term in context. Bilingual hints and feedback (Arabic + English).",
+  "shuffleQuestions": true,
+  "shuffleOptions": true,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Choose the word: \"The patient described a pain that ___ with every heartbeat.\"",
+      "options": ["throbs", "itches", "tingles", "numbs"],
+      "answerIndex": 0,
+      "hint": "throb = يخفق / ينبض بألم — ابحث عن الكلمة التي تصف ألماً نابضاً مع النبض.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة throb تعني «ينبض بألم»، وهي تناسب الألم المصاحب لكل نبضة قلب.",
+        "incorrect": "الإجابة الصحيحة throb (ينبض بألم). أمّا itch فتعني «يحكّ»، و tingle تعني «يخدر/يوخز»، و numb تعني «يفقد الإحساس» — ولا يصف أيٌّ منها ألماً نابضاً مع النبض."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "The nurse used a stethoscope to ___ the patient's lungs and heart.",
+      "options": ["auscultate", "palpate", "inspect", "percuss"],
+      "answerIndex": 0,
+      "hint": [
+        "auscultation = التسمّع (الإصغاء بالسمّاعة الطبية).",
+        "الأداة المذكورة هي السمّاعة (stethoscope)، فالفعل المطلوب متعلّق بالسمع."
+      ],
+      "feedback": {
+        "correct": "أحسنت ✓ الفعل auscultate يعني «يتسمّع»، أي يُصغي إلى أصوات الجسم بالسمّاعة.",
+        "incorrect": "الإجابة الصحيحة auscultate (يتسمّع بالسمّاعة). أمّا palpate فتعني «يَجُسّ باليد»، و inspect تعني «يفحص بالنظر»، و percuss تعني «يَقرَع/يطرُق» — والسمّاعة تُستخدم للتسمّع."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Examining the body by feeling it with the hands is called ___.",
+      "options": ["palpation", "auscultation", "radiography", "urinalysis"],
+      "answerIndex": 0,
+      "hint": "palpation = الجَسّ — الفحص باللمس باستخدام اليدين.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة palpation تعني «الجَسّ»، أي الفحص باللمس.",
+        "incorrect": "الإجابة الصحيحة palpation (الجَسّ باللمس). أمّا auscultation فهي «التسمّع بالسمّاعة»، و radiography «التصوير بالأشعة»، و urinalysis «تحليل البول» — ولا يعتمد أيٌّ منها على اللمس باليد."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "A yellow colour of a newborn baby's skin and eyes is called ___.",
+      "options": ["jaundice", "asthma", "obesity", "anxiety"],
+      "answerIndex": 0,
+      "hint": "jaundice = اليَرَقان (الصُّفار) — لونٌ أصفر يظهر على الجلد والعينين.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة jaundice تعني «اليَرَقان»، وهو اصفرار الجلد والعينين وكثيراً ما يظهر عند حديثي الولادة.",
+        "incorrect": "الإجابة الصحيحة jaundice (اليَرَقان/الصُّفار). أمّا asthma فهي «الرَّبْو»، و obesity «السِّمنة»، و anxiety «القَلَق» — ولا يدل أيٌّ منها على اصفرار الجلد."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "A doctor who cares mainly for older adults specialises in ___.",
+      "options": ["geriatrics", "pediatrics", "obstetrics", "primary care"],
+      "answerIndex": 0,
+      "hint": "geriatrics = طب الشيخوخة / طب المسنّين.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة geriatrics تعني «طب الشيخوخة»، أي رعاية كبار السن.",
+        "incorrect": "الإجابة الصحيحة geriatrics (طب المسنّين). أمّا pediatrics فهي «طب الأطفال»، و obstetrics «طب التوليد»، و primary care «الرعاية الأولية» عامة — والمطلوب هو تخصص كبار السن تحديداً."
+      }
+    },
+    {
+      "id": "q6",
+      "prompt": "A laboratory test that examines a sample of urine is a(n) ___.",
+      "options": ["urinalysis", "biopsy", "x-ray", "ECG"],
+      "answerIndex": 0,
+      "hint": "urinalysis = تحليل البول (urine = البول).",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة urinalysis تعني «تحليل البول».",
+        "incorrect": "الإجابة الصحيحة urinalysis (تحليل البول). أمّا biopsy فهي «خَزعة» (عينة نسيجية)، و x-ray «أشعة سينية»، و ECG «تخطيط كهربية القلب» — ولا يفحص أيٌّ منها البول."
+      }
+    },
+    {
+      "id": "q7",
+      "prompt": "Taking a small sample of tissue to examine it in the lab is called a ___.",
+      "options": ["biopsy", "pulse", "symptom", "referral"],
+      "answerIndex": 0,
+      "hint": "biopsy = خَزعة — أخذ عينة نسيجية صغيرة للفحص.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة biopsy تعني «الخَزعة»، أي أخذ عينة من النسيج لفحصها.",
+        "incorrect": "الإجابة الصحيحة biopsy (خَزعة). أمّا pulse فهي «النبض»، و symptom «العَرَض المرضي»، و referral «التحويل إلى أخصائي» — ولا يعني أيٌّ منها أخذ عينة نسيجية."
+      }
+    },
+    {
+      "id": "q8",
+      "prompt": "Medical notes must be ___ — clear and easy to read.",
+      "options": ["legible", "chronic", "verbal", "therapeutic"],
+      "answerIndex": 0,
+      "hint": "legible = واضح / مقروء — الجملة نفسها تشرحها: «clear and easy to read».",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة legible تعني «واضح/مقروء».",
+        "incorrect": "الإجابة الصحيحة legible (واضح/مقروء). أمّا chronic فتعني «مزمن»، و verbal «لفظي/شفهي»، و therapeutic «علاجي» — ولا يصف أيٌّ منها وضوح الكتابة."
+      }
+    }
+  ]
+}

@@ -98,3 +98,56 @@ h1{font-size:30px; line-height:1.1; margin:8px 0 4px; font-weight:800; letter-sp
 .hide{display:none !important}
 @media (max-width:420px){ h1{font-size:26px} .term{font-size:28px} .opt .txt{font-size:17px} }
 @media (prefers-reduced-motion:reduce){ .ecg .track{animation:none} *{transition:none !important} }
+
+/* ===== English multiple-choice modules page (body.mc) ===== */
+a.btn{text-decoration:none}
+/* Module list */
+.modlist{display:flex; flex-direction:column; gap:10px}
+.modloading, .modempty{color:var(--muted); font-size:14px; padding:14px; text-align:center;
+  background:var(--surface-2); border:1px solid var(--line); border-radius:12px}
+.modcard{background:var(--surface-2); border:1px solid var(--line); border-radius:12px; padding:14px 16px;
+  display:flex; align-items:center; gap:12px; flex-wrap:wrap}
+.modmain{flex:1; min-width:180px}
+.modtitle{font-weight:700; font-size:16px; letter-spacing:-.01em}
+.moddesc{color:var(--muted); font-size:13px; margin-top:3px}
+.modmeta{font-family:var(--mono); font-size:11px; color:var(--primary); margin-top:8px; letter-spacing:.02em}
+.modactions{display:flex; gap:8px; flex-shrink:0}
+.modactions .btn{width:auto; padding:10px 16px; font-size:14px}
+
+/* Question prompt (English, LTR, with room for Arabic in-line) */
+.mc .prompt{font-size:20px; font-weight:700; line-height:1.35; margin:8px 0 2px; word-wrap:break-word; font-family:var(--sans)}
+.hintrow{margin-top:12px}
+.btn-hint{width:auto; display:inline-block; padding:9px 14px; font-size:14px; font-weight:600;
+  background:var(--surface-2); color:var(--primary); border:1px solid var(--line)}
+.btn-hint:hover:not(:disabled){border-color:var(--primary)}
+.btn-hint:disabled{opacity:.55; cursor:default}
+.hint{margin-top:10px; background:#f4f8f7; border:1px solid var(--line); border-left:3px solid var(--accent);
+  border-radius:10px; padding:12px 14px; font-size:15px; line-height:1.6; color:var(--ink)}
+.hint ul{margin:0; padding-left:18px}
+.hint li{margin:2px 0}
+
+/* English options: LTR, sans font, key on the left */
+.mc .opt{text-align:left; justify-content:flex-start; padding:14px 16px 14px 44px}
+.mc .opt .txt{font-family:var(--sans); font-size:16px; font-weight:600; direction:ltr}
+
+/* Verdict/feedback: allow long bilingual text to wrap naturally */
+.mc .verdict{align-items:flex-start; font-weight:500; line-height:1.55; display:block}
+.mc .verdict .badge{display:inline-block; margin-right:8px; vertical-align:middle; font-weight:600}
+.mc .miss .ar{font-family:var(--sans); direction:ltr; text-align:left}
+
+/* ===== QR modal ===== */
+.modal{position:fixed; inset:0; z-index:50; display:flex; align-items:center; justify-content:center; padding:20px}
+.modal-backdrop{position:absolute; inset:0; background:rgba(10,43,39,.55); backdrop-filter:blur(2px)}
+.modal-card{position:relative; background:var(--surface); border:1px solid var(--line); border-radius:var(--r);
+  box-shadow:var(--shadow); padding:24px 22px; width:100%; max-width:320px; text-align:center; animation:pop .18s ease-out}
+@keyframes pop{from{transform:scale(.94); opacity:0} to{transform:scale(1); opacity:1}}
+.modal-x{position:absolute; top:8px; right:10px; border:0; background:none; color:var(--muted);
+  font-size:26px; line-height:1; cursor:pointer; padding:4px 8px; border-radius:8px}
+.modal-x:hover{color:var(--ink)}
+.modal-card .eyebrow{margin-bottom:14px}
+.qr{display:block; width:240px; height:240px; max-width:100%; margin:0 auto; border-radius:8px;
+  background:#fff; image-rendering:pixelated}
+.qr-url{font-family:var(--mono); font-size:12px; color:var(--muted); word-break:break-all; margin:14px 0 0}
+.qr-url a{color:var(--primary); text-decoration:none}
+.qr-url a:hover{text-decoration:underline}
+.modal-card a.btn{text-decoration:none}

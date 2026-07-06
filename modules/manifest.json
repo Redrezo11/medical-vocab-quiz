@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "modules": [
+    {
+      "id": "med-starter-word-choice",
+      "file": "starter.json",
+      "title": "Starter — Medical Word Choice",
+      "description": "اختيار المصطلح الطبي الصحيح في السياق. تلميحات وتغذية راجعة بالعربية والإنجليزية.",
+      "count": 8
+    },
+    {
+      "id": "med-exam-and-diagnostics",
+      "file": "exam-and-diagnostics.json",
+      "title": "Examination & Diagnostics",
+      "description": "الفحص السريري والتصوير والتحاليل — اختر المصطلح المناسب.",
+      "count": 12
+    },
+    {
+      "id": "med-specialties-and-care",
+      "file": "specialties-and-care.json",
+      "title": "Specialties, Care & Communication",
+      "description": "التخصصات والرعاية والتواصل مع المريض — اختر الكلمة المناسبة.",
+      "count": 12
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "med-exam-and-diagnostics",
+  "title": "Examination & Diagnostics",
+  "description": "Clinical examination techniques, medical imaging and lab tests. Bilingual hints and feedback.",
+  "shuffleQuestions": true,
+  "shuffleOptions": true,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Tapping on the body and listening to the sound to assess what lies beneath is called ___.",
+      "options": ["percussion", "palpation", "auscultation", "inspection"],
+      "answerIndex": 0,
+      "hint": "percussion = القَرْع — الطرق على الجسم للفحص.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة percussion تعني «القَرْع»، أي الطرق على الجسم وسماع الصوت الناتج.",
+        "incorrect": "الإجابة الصحيحة percussion (القَرْع). أمّا palpation فهي «الجَسّ باللمس»، و auscultation «التسمّع بالسمّاعة»، و inspection «الفحص بالنظر» — والقَرْع وحده يعتمد على الطرق وسماع الصوت."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Which scan uses a strong magnetic field and radio waves — not radiation?",
+      "options": ["MRI", "CT scan", "x-ray", "ultrasound"],
+      "answerIndex": 0,
+      "hint": "MRI = التصوير بالرنين المغناطيسي — يعتمد على المغناطيس لا على الإشعاع.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة MRI هي «التصوير بالرنين المغناطيسي»، ويستخدم مجالاً مغناطيسياً وموجات راديوية.",
+        "incorrect": "الإجابة الصحيحة MRI (الرنين المغناطيسي). أمّا CT scan و x-ray فيستخدمان الأشعة السينية (radiation)، و ultrasound يستخدم الموجات الصوتية — والرنين المغناطيسي وحده يعتمد على المغناطيس."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Which imaging uses high-frequency sound waves and a gel on the skin?",
+      "options": ["ultrasound", "x-ray", "MRI", "biopsy"],
+      "answerIndex": 0,
+      "hint": "ultrasound = الموجات فوق الصوتية / السونار — يُستخدم معه جِل (gel) على الجلد.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة ultrasound تعني «الموجات فوق الصوتية»، وتستخدم موجات صوتية وجِل على الجلد.",
+        "incorrect": "الإجابة الصحيحة ultrasound (السونار). أمّا x-ray و MRI فلا يستخدمان الجِل الصوتي، و biopsy هي «خَزعة» وليست تصويراً — والموجات فوق الصوتية وحدها تعتمد على الصوت والجِل."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Which test records the electrical activity of the heart?",
+      "options": ["ECG", "urinalysis", "biopsy", "x-ray"],
+      "answerIndex": 0,
+      "hint": "ECG = تخطيط كهربية القلب — يسجّل النشاط الكهربائي للقلب.",
+      "feedback": {
+        "correct": "أحسنت ✓ ECG هو «تخطيط كهربية القلب»، ويسجّل النشاط الكهربائي للقلب.",
+        "incorrect": "الإجابة الصحيحة ECG (تخطيط كهربية القلب). أمّا urinalysis فهي «تحليل البول»، و biopsy «خَزعة»، و x-ray «أشعة سينية» — ولا يسجّل أيٌّ منها كهرباء القلب."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "A thin, flexible tube with a camera used to look inside the body is a(n) ___.",
+      "options": ["endoscope", "stethoscope", "x-ray", "gel"],
+      "answerIndex": 0,
+      "hint": "endoscope = منظار داخلي — أنبوب مزوّد بكاميرا لرؤية داخل الجسم.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة endoscope تعني «المنظار الداخلي»، وهو أنبوب فيه كاميرا للنظر داخل الجسم.",
+        "incorrect": "الإجابة الصحيحة endoscope (المنظار الداخلي). أمّا stethoscope فهي «السمّاعة الطبية»، و x-ray «الأشعة السينية»، و gel «الجِل» — والمنظار وحده أنبوب بكاميرا داخل الجسم."
+      }
+    },
+    {
+      "id": "q6",
+      "prompt": "The word ___ means \"relating to the kidneys.\"",
+      "options": ["renal", "cardiac", "hepatic", "verbal"],
+      "answerIndex": 0,
+      "hint": "renal = كُلوي (kidney = كُلية).",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة renal تعني «كُلوي»، أي متعلّق بالكلى.",
+        "incorrect": "الإجابة الصحيحة renal (كُلوي). أمّا cardiac فتعني «قلبي»، و hepatic «كبدي»، و verbal «لفظي» — و renal وحدها تخص الكلى."
+      }
+    },
+    {
+      "id": "q7",
+      "prompt": "Pulse, temperature, breathing rate and blood pressure are together called the patient's ___.",
+      "options": ["vital signs", "symptoms", "body language", "medical record"],
+      "answerIndex": 0,
+      "hint": "vital signs = العلامات الحيوية — النبض والحرارة والتنفّس وضغط الدم.",
+      "feedback": {
+        "correct": "أحسنت ✓ عبارة vital signs تعني «العلامات الحيوية»، وتشمل النبض والحرارة والتنفّس وضغط الدم.",
+        "incorrect": "الإجابة الصحيحة vital signs (العلامات الحيوية). أمّا symptoms فهي «الأعراض» التي يشعر بها المريض، و body language «لغة الجسد»، و medical record «السجل الطبي» — والعلامات الحيوية هي القياسات الأساسية للجسم."
+      }
+    },
+    {
+      "id": "q8",
+      "prompt": "The rhythmic beating felt in an artery as the heart pumps blood is the ___.",
+      "options": ["pulse", "wheeze", "affect", "status"],
+      "answerIndex": 0,
+      "hint": "pulse = النبض — يُحَسّ في الشريان مع كل ضربة قلب.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة pulse تعني «النبض»، وهو الخفقان المحسوس في الشريان مع ضخّ القلب.",
+        "incorrect": "الإجابة الصحيحة pulse (النبض). أمّا wheeze فهي «الأزيز» عند التنفّس، و affect «التعبير الانفعالي»، و status «الحالة» — والنبض وحده هو ضربات الشريان."
+      }
+    },
+    {
+      "id": "q9",
+      "prompt": "A whistling sound when breathing, common in asthma, is called a ___.",
+      "options": ["wheeze", "cough", "throb", "pulse"],
+      "answerIndex": 0,
+      "hint": "wheeze = أزيز — صوت صفير عند التنفّس.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة wheeze تعني «الأزيز»، وهو صوت صفير أثناء التنفّس.",
+        "incorrect": "الإجابة الصحيحة wheeze (الأزيز). أمّا cough فهي «السُّعال»، و throb «الخفقان بألم»، و pulse «النبض» — والأزيز وحده صوت صفير أثناء التنفّس."
+      }
+    },
+    {
+      "id": "q10",
+      "prompt": "Examining a patient by looking at them carefully is called ___.",
+      "options": ["inspection", "palpation", "percussion", "auscultation"],
+      "answerIndex": 0,
+      "hint": "inspection = الفحص بالنظر / المعاينة.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة inspection تعني «الفحص بالنظر»، أي معاينة المريض بالعين.",
+        "incorrect": "الإجابة الصحيحة inspection (الفحص بالنظر). أمّا palpation فهي «الجَسّ باللمس»، و percussion «القَرْع»، و auscultation «التسمّع» — والفحص بالنظر وحده يعتمد على العين."
+      }
+    },
+    {
+      "id": "q11",
+      "prompt": "A ___ gives the results of examining tissue or cells in the laboratory.",
+      "options": ["pathology report", "medical record", "plan of care", "referral"],
+      "answerIndex": 0,
+      "hint": "pathology report = تقرير علم الأمراض — نتائج فحص الأنسجة.",
+      "feedback": {
+        "correct": "أحسنت ✓ عبارة pathology report تعني «تقرير علم الأمراض»، ويحوي نتائج فحص الأنسجة.",
+        "incorrect": "الإجابة الصحيحة pathology report (تقرير علم الأمراض). أمّا medical record فهو «السجل الطبي» الكامل، و plan of care «خطة الرعاية»، و referral «التحويل» — وتقرير علم الأمراض وحده يعرض نتائج فحص الأنسجة."
+      }
+    },
+    {
+      "id": "q12",
+      "prompt": "Which imaging combines many x-ray images into cross-sections of the body?",
+      "options": ["CT scan", "ultrasound", "ECG", "urinalysis"],
+      "answerIndex": 0,
+      "hint": "CT scan = الأشعة المقطعية — تجمع صور أشعة سينية متعددة في مقاطع.",
+      "feedback": {
+        "correct": "أحسنت ✓ CT scan هي «الأشعة المقطعية»، وتجمع صور أشعة سينية عديدة في مقاطع عرضية.",
+        "incorrect": "الإجابة الصحيحة CT scan (الأشعة المقطعية). أمّا ultrasound فيستخدم الصوت، و ECG يسجّل كهرباء القلب، و urinalysis تحليل بول — والأشعة المقطعية وحدها تجمع صور الأشعة السينية في مقاطع."
+      }
+    }
+  ]
+}

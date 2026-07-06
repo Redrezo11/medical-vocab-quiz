@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "id": "med-specialties-and-care",
+  "title": "Specialties, Care & Communication",
+  "description": "Medical specialties, types of care, training and patient communication. Bilingual hints and feedback.",
+  "shuffleQuestions": true,
+  "shuffleOptions": true,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "A doctor who treats infants and children works in ___.",
+      "options": ["pediatrics", "geriatrics", "family medicine", "urgent care"],
+      "answerIndex": 0,
+      "hint": "pediatrics = طب الأطفال (infant = رضيع).",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة pediatrics تعني «طب الأطفال».",
+        "incorrect": "الإجابة الصحيحة pediatrics (طب الأطفال). أمّا geriatrics فهي «طب المسنّين»، و family medicine «طب الأسرة» لكل الأعمار، و urgent care «الرعاية العاجلة» — وطب الأطفال وحده يخص الرُّضّع والأطفال."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "The first point of contact for everyday, non-emergency health needs is ___.",
+      "options": ["primary care", "urgent care", "residency", "fellowship"],
+      "answerIndex": 0,
+      "hint": "primary care = الرعاية الأولية — أول جهة يراجعها المريض للحالات الاعتيادية.",
+      "feedback": {
+        "correct": "أحسنت ✓ عبارة primary care تعني «الرعاية الأولية»، وهي أول نقطة تواصل للحالات الاعتيادية.",
+        "incorrect": "الإجابة الصحيحة primary care (الرعاية الأولية). أمّا urgent care فهي «الرعاية العاجلة»، و residency و fellowship مراحل تدريب الأطباء — والرعاية الأولية وحدها هي نقطة البداية الاعتيادية."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Care that aims to stop illness before it starts is ___ care.",
+      "options": ["preventative", "urgent", "therapeutic", "chronic"],
+      "answerIndex": 0,
+      "hint": "preventative = وِقائي — يمنع المرض قبل حدوثه.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة preventative تعني «وِقائي»، أي يمنع المرض قبل وقوعه.",
+        "incorrect": "الإجابة الصحيحة preventative (وِقائي). أمّا urgent فتعني «عاجل»، و therapeutic «علاجي» (بعد المرض)، و chronic «مزمن» — والرعاية الوقائية وحدها تسبق المرض."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "When a family doctor sends a patient to a specialist, they ___ the patient.",
+      "options": ["refer", "counsel", "document", "evaluate"],
+      "answerIndex": 0,
+      "hint": "refer = يُحوّل المريض إلى أخصائي.",
+      "feedback": {
+        "correct": "أحسنت ✓ الفعل refer يعني «يُحوّل»، أي يُرسل المريض إلى أخصائي.",
+        "incorrect": "الإجابة الصحيحة refer (يُحوّل). أمّا counsel فتعني «يُرشِد/ينصح»، و document «يُوثّق»، و evaluate «يُقيّم» — والتحويل وحده هو إرسال المريض لأخصائي آخر."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "After medical school, a new doctor's period of supervised hospital training is called a ___.",
+      "options": ["residency", "prerequisite", "license", "bachelor's degree"],
+      "answerIndex": 0,
+      "hint": "residency = الإقامة — تدريب الأطباء بعد التخرّج.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة residency تعني «الإقامة»، وهي تدريب الطبيب بعد كلية الطب.",
+        "incorrect": "الإجابة الصحيحة residency (الإقامة). أمّا prerequisite فهي «متطلّب سابق»، و license «رُخصة المزاولة»، و bachelor's degree «درجة البكالوريوس» — والإقامة وحدها هي التدريب الإشرافي بعد التخرّج."
+      }
+    },
+    {
+      "id": "q6",
+      "prompt": "Specialised training taken after residency, to sub-specialise, is a ___.",
+      "options": ["fellowship", "residency", "foundation program", "undergraduate"],
+      "answerIndex": 0,
+      "hint": "fellowship = الزمالة — تدريب تخصصي دقيق بعد الإقامة.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة fellowship تعني «الزمالة»، وهي تدريب تخصصي دقيق يأتي بعد الإقامة.",
+        "incorrect": "الإجابة الصحيحة fellowship (الزمالة). أمّا residency فهي «الإقامة» التي تسبقها، و foundation program «برنامج تأسيسي» للأطباء الجُدد، و undergraduate «طالب بكالوريوس» — والزمالة وحدها هي التخصص الدقيق بعد الإقامة."
+      }
+    },
+    {
+      "id": "q7",
+      "prompt": "Understanding and sharing a patient's feelings is called ___.",
+      "options": ["empathy", "anxiety", "jargon", "status"],
+      "answerIndex": 0,
+      "hint": "empathy = التعاطف — الإحساس بمشاعر المريض ومشاركته إيّاها.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة empathy تعني «التعاطف»، أي فهم مشاعر المريض ومشاركته إيّاها.",
+        "incorrect": "الإجابة الصحيحة empathy (التعاطف). أمّا anxiety فتعني «القَلَق»، و jargon «المصطلحات المهنية»، و status «الحالة» — والتعاطف وحده هو مشاركة مشاعر المريض."
+      }
+    },
+    {
+      "id": "q8",
+      "prompt": "Technical medical language that ordinary patients may not understand is called ___.",
+      "options": ["jargon", "rapport", "empathy", "affect"],
+      "answerIndex": 0,
+      "hint": "jargon = مصطلحات مهنية / لغة تخصصية قد لا يفهمها المريض.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة jargon تعني «المصطلحات المهنية»، أي اللغة التخصصية الصعبة على المريض.",
+        "incorrect": "الإجابة الصحيحة jargon (المصطلحات المهنية). أمّا rapport فهي «العلاقة الودّية»، و empathy «التعاطف»، و affect «التعبير الانفعالي» — والمصطلحات المهنية وحدها هي اللغة التخصصية."
+      }
+    },
+    {
+      "id": "q9",
+      "prompt": "A trusting, friendly relationship between clinician and patient is called ___.",
+      "options": ["rapport", "incontinence", "exhaustion", "shortage"],
+      "answerIndex": 0,
+      "hint": "rapport = علاقة وُدّية قائمة على الثقة.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة rapport تعني «علاقة ودّية قائمة على الثقة» بين الطبيب والمريض.",
+        "incorrect": "الإجابة الصحيحة rapport (علاقة ثقة ودّية). أمّا incontinence فهي «السَّلَس»، و exhaustion «الإنهاك»، و shortage «النقص» — و rapport وحدها تصف علاقة الثقة."
+      }
+    },
+    {
+      "id": "q10",
+      "prompt": "A question that cannot be answered with just \"yes\" or \"no\" is a(n) ___.",
+      "options": ["open-ended question", "near miss", "plan of care", "shift change"],
+      "answerIndex": 0,
+      "hint": "open-ended question = سؤال مفتوح — لا يُجاب عنه بنعم أو لا فقط.",
+      "feedback": {
+        "correct": "أحسنت ✓ عبارة open-ended question تعني «السؤال المفتوح»، الذي يدعو المريض للشرح لا للإجابة بنعم/لا.",
+        "incorrect": "الإجابة الصحيحة open-ended question (السؤال المفتوح). أمّا near miss فهي «حادث وشيك»، و plan of care «خطة الرعاية»، و shift change «تغيير المناوبة» — والسؤال المفتوح وحده يدعو للشرح."
+      }
+    },
+    {
+      "id": "q11",
+      "prompt": "Taking several different medicines at the same time is called ___.",
+      "options": ["polypharmacy", "drug interaction", "malpractice", "obesity"],
+      "answerIndex": 0,
+      "hint": "polypharmacy = تعدّد الأدوية — تناول عدة أدوية معاً (شائع عند كبار السن).",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة polypharmacy تعني «تعدّد الأدوية»، أي استخدام عدة أدوية في الوقت نفسه.",
+        "incorrect": "الإجابة الصحيحة polypharmacy (تعدّد الأدوية). أمّا drug interaction فهي «التداخل الدوائي» (تأثير دواء في آخر)، و malpractice «سوء الممارسة»، و obesity «السِّمنة» — وتعدّد الأدوية وحده هو تناول عدة أدوية معاً."
+      }
+    },
+    {
+      "id": "q12",
+      "prompt": "Loss of control over the bladder or bowels is called ___.",
+      "options": ["incontinence", "dizziness", "exhaustion", "jaundice"],
+      "answerIndex": 0,
+      "hint": "incontinence = السَّلَس — عدم التحكّم في البول أو البراز.",
+      "feedback": {
+        "correct": "أحسنت ✓ كلمة incontinence تعني «السَّلَس»، أي فقدان التحكّم في البول أو البراز.",
+        "incorrect": "الإجابة الصحيحة incontinence (السَّلَس). أمّا dizziness فهي «الدُّوار»، و exhaustion «الإنهاك»، و jaundice «اليَرَقان» — والسَّلَس وحده هو فقدان التحكّم في الإخراج."
+      }
+    }
+  ]
+}

@@ -5,32 +5,49 @@ A small static web app for self-testing the **114 Career Path Medical** midterm 
 words you miss are saved to a **review pile** (in `localStorage`) so you can retest just the
 weak ones later. Built with plain HTML, CSS, and JavaScript — no build step, no dependencies.
 
+**Live site:** https://redrezo11.github.io/medical-vocab-quiz/
+
 ## Files
-- `index.html` — markup and page structure
-- `styles.css` — all styling
-- `data.js` — the 116-term deck (English term + Arabic meaning)
-- `app.js` — quiz engine, scoring, and the review-pile logic
+- `index.html` — markup and page structure (English→Arabic quiz + QR modal)
+- `styles.css` — all styling (shared by both pages)
+- `data.js` — the term deck (English term + Arabic meaning)
+- `app.js` — quiz engine, scoring, review-pile logic, and the QR modal
+- `modules.html` / `modules.js` — the English **multiple-choice modules** page
+- `modules/` — module registry (`manifest.json`) + one JSON file per module
+- `qr-home.svg` — pre-generated QR code linking to the live site (shown in the QR modal)
+- `.github/workflows/deploy.yml` — GitHub Actions workflow that deploys the site to Pages
 - `.nojekyll` — tells GitHub Pages to serve the files as-is
+
+## Features
+- **English→Arabic quiz** (`index.html`): read a medical term, pick its Arabic meaning; misses are saved to a review pile.
+- **Multiple-choice modules** (`modules.html`): registry-driven MC quizzes with bilingual (Arabic + English) hints and per-question feedback. Each module keeps its own review pile. Add modules by dropping a JSON file in `modules/` and registering it in `modules/manifest.json` — see [`documentations/module-authoring-guide.md`](documentations/module-authoring-guide.md).
+- **QR code**: the “Show QR code” button opens a modal with a static QR (`qr-home.svg`) that points at the live site — no runtime third-party calls, works offline.
+
+> **Note:** the modules page uses `fetch()`, which browsers block on `file://`. To try it locally, run a static server (`python -m http.server`) instead of double-clicking `modules.html`. The English→Arabic quiz still works offline.
 
 ## Run it locally
 Just open `index.html` in a browser. (Everything is client-side; no server needed.)
 
-## Publish on GitHub Pages
-1. Create a new repository on GitHub, e.g. `medical-vocab-quiz`.
-2. Upload these files to the repo root (drag-and-drop in the GitHub web UI, or push with git):
-   ```bash
-   git init
-   git add .
-   git commit -m "Term Check medical vocab quiz"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/medical-vocab-quiz.git
-   git push -u origin main
-   ```
-3. In the repo, go to **Settings → Pages**.
-4. Under **Build and deployment → Source**, choose **Deploy from a branch**.
-5. Set **Branch** to `main` and folder to `/ (root)`, then **Save**.
-6. Wait ~1 minute. Your site goes live at:
-   `https://YOUR-USERNAME.github.io/medical-vocab-quiz/`
+## Publish on GitHub Pages (GitHub Actions)
+This repo deploys via a **GitHub Actions** workflow (`.github/workflows/deploy.yml`) rather than
+the legacy “Deploy from a branch” builder — it gives build logs and handles rapid pushes cleanly.
+
+To make everyday updates, just push to `main`:
+```bash
+git add .
+git commit -m "Update quiz"
+git push
+```
+The workflow rebuilds and redeploys automatically; the live site is
+`https://redrezo11.github.io/medical-vocab-quiz/` (~1 minute after the run finishes).
+
+**One-time setup** (already done for this repo): point Pages at Actions —
+```bash
+gh api -X PUT repos/redrezo11/medical-vocab-quiz/pages -f build_type=workflow
+```
+Then in **Settings → Pages**, **Source** should read **GitHub Actions**.
+
+> After a deploy, GitHub Pages caches assets for ~10 minutes. If a change doesn’t show up, hard-refresh (Ctrl/Cmd+F5) before assuming the deploy failed.
 
 ## Editing the vocabulary
 Open `data.js` and edit the list. Each card is one object:
