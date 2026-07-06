@@ -1,0 +1,810 @@
+{
+  "schemaVersion": 1,
+  "id": "medical114-core-vocabulary-test-2",
+  "title": "Medical Vocabulary Test 2",
+  "description": "اختبار مفردات المسار الطبي (114 Career Path Medical) — الجزء 2 — اختر الكلمة المناسبة لإكمال الجملة.",
+  "shuffleQuestions": true,
+  "shuffleOptions": true,
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "The nurse asked him to describe every ___ he had noticed since yesterday.",
+      "options": [
+        "symptom",
+        "affect",
+        "status",
+        "document"
+      ],
+      "answerIndex": 0,
+      "hint": "symptom = عَرَض — لاحظ عبارة \"he had noticed since yesterday\"، الممرضة طلبت وصف كل الأعراض التي لاحظها المريض بنفسه.",
+      "feedback": {
+        "correct": "أحسنت ✓ symptom = عَرَض. الممرضة طلبت وصف كل الأعراض التي لاحظها المريض بنفسه.",
+        "incorrect": "الإجابة الصحيحة هي symptom (عَرَض). أمّا affect تعني «التعبير الانفعالي»، و status تعني «الحالة»، و document تعني «يُوثّق» — وكلها لا تصف علامة مرضية يشعر بها المريض ويُبلغ عنها."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "After the long hike, she felt a deep ___ in her legs.",
+      "options": [
+        "muscle ache",
+        "headache",
+        "fever",
+        "wheeze"
+      ],
+      "answerIndex": 0,
+      "hint": "muscle ache = ألم عضلي — لاحظ عبارة \"after the long hike\"، المشي الطويل يسبب ألماً في عضلات الساقين تحديداً.",
+      "feedback": {
+        "correct": "أحسنت ✓ muscle ache = ألم عضلي. المشي الطويل يسبب ألماً في عضلات الساقين تحديداً.",
+        "incorrect": "الإجابة الصحيحة هي muscle ache (ألم عضلي). أمّا headache تعني «صُداع»، و fever تعني «حُمّى»، و wheeze تعني «أزيز» — وكلها لا تصف الألم أو الوجع الموضعي في العضلات."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "The doctor listened as the patient's chest produced a persistent ___ during the exam.",
+      "options": [
+        "cough",
+        "wheeze",
+        "throb",
+        "fever"
+      ],
+      "answerIndex": 0,
+      "hint": "cough = سُعال — لاحظ عبارة \"during the exam\"، السعال المستمر هو ما لاحظه الطبيب أثناء الفحص.",
+      "feedback": {
+        "correct": "أحسنت ✓ cough = سُعال. السعال المستمر هو ما لاحظه الطبيب أثناء الفحص.",
+        "incorrect": "الإجابة الصحيحة هي cough (سُعال). أمّا wheeze تعني «أزيز»، و throb تعني «يخفق»، و fever تعني «حُمّى» — وكلها لا تصف صوت السعال المتكرر تحديداً."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "With every exhale, a high-pitched ___ could be heard from his chest.",
+      "options": [
+        "wheeze",
+        "cough",
+        "throb",
+        "runny"
+      ],
+      "answerIndex": 0,
+      "hint": "wheeze = أزيز — لاحظ عبارة \"high-pitched\"، الأزيز هو صوت صفير مرتفع يُسمع أثناء التنفس، خاصة عند الزفير.",
+      "feedback": {
+        "correct": "أحسنت ✓ wheeze = أزيز. الأزيز هو صوت صفير مرتفع يُسمع أثناء التنفس، خاصة عند الزفير.",
+        "incorrect": "الإجابة الصحيحة هي wheeze (أزيز). أمّا cough تعني «سُعال»، و throb تعني «يخفق»، و runny تعني «سائل / سيلان» — وكلها لا تصف الصوت الصفير المميز الذي يصدر أثناء التنفس."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "A yearly vaccine can lower the risk of catching the seasonal ___.",
+      "options": [
+        "flu",
+        "cold",
+        "cough",
+        "fever"
+      ],
+      "answerIndex": 0,
+      "hint": "flu = إنفلونزا — لاحظ عبارة \"A yearly vaccine\"، اللقاح السنوي يُعطى تحديداً للوقاية من الإنفلونزا الموسمية.",
+      "feedback": {
+        "correct": "أحسنت ✓ flu = إنفلونزا. اللقاح السنوي يُعطى تحديداً للوقاية من الإنفلونزا الموسمية.",
+        "incorrect": "الإجابة الصحيحة هي flu (إنفلونزا). أمّا cold تعني «زُكام»، و cough تعني «سُعال»، و fever تعني «حُمّى» — وكلها لا تُعطى عادة كلقاح سنوي موسمي بهذا الشكل."
+      }
+    },
+    {
+      "id": "q6",
+      "prompt": "A runny nose, sore throat, and sneezing are classic signs of the common ___.",
+      "options": [
+        "cold",
+        "flu",
+        "asthma",
+        "jaundice"
+      ],
+      "answerIndex": 0,
+      "hint": "cold = زُكام — لاحظ عبارة \"sore throat, and sneezing\"، سيلان الأنف والتهاب الحلق والعطاس أعراض كلاسيكية لنزلة البرد.",
+      "feedback": {
+        "correct": "أحسنت ✓ cold = زُكام. سيلان الأنف والتهاب الحلق والعطاس أعراض كلاسيكية لنزلة البرد.",
+        "incorrect": "الإجابة الصحيحة هي cold (زُكام). أمّا flu تعني «إنفلونزا»، و asthma تعني «الرَّبْو»، و jaundice تعني «اليَرَقان» — وكلها لا تصف هذه المجموعة الخفيفة من الأعراض المرتبطة بالزكام."
+      }
+    },
+    {
+      "id": "q7",
+      "prompt": "A quick ___ of the skin revealed a rash the patient hadn't mentioned.",
+      "options": [
+        "inspection",
+        "palpation",
+        "percussion",
+        "auscultation"
+      ],
+      "answerIndex": 0,
+      "hint": "inspection = الفحص بالنظر — لاحظ عبارة \"revealed a rash\"، الفحص بالنظر السريع كشف عن طفح جلدي لم يذكره المريض.",
+      "feedback": {
+        "correct": "أحسنت ✓ inspection = الفحص بالنظر. الفحص بالنظر السريع كشف عن طفح جلدي لم يذكره المريض.",
+        "incorrect": "الإجابة الصحيحة هي inspection (الفحص بالنظر). أمّا palpation تعني «الجَسّ»، و percussion تعني «القَرْع»، و auscultation تعني «التسمّع» — وكلها لا تعتمد على النظر المباشر لاكتشاف علامة ظاهرة على الجلد."
+      }
+    },
+    {
+      "id": "q8",
+      "prompt": "After surgery, the patient was kept under close ___ for any signs of complications.",
+      "options": [
+        "observation",
+        "palpation",
+        "percussion",
+        "auscultation"
+      ],
+      "answerIndex": 0,
+      "hint": "observation = الملاحظة — لاحظ عبارة \"for any signs of complications\"، المراقبة المستمرة للمريض بعد الجراحة تصف observation تحديداً.",
+      "feedback": {
+        "correct": "أحسنت ✓ observation = الملاحظة. المراقبة المستمرة للمريض بعد الجراحة تصف observation تحديداً.",
+        "incorrect": "الإجابة الصحيحة هي observation (الملاحظة). أمّا palpation تعني «الجَسّ»، و percussion تعني «القَرْع»، و auscultation تعني «التسمّع» — وكلها تقنيات فحص مباشرة، لا مراقبة مستمرة عبر الوقت."
+      }
+    },
+    {
+      "id": "q9",
+      "prompt": "A hollow sound during ___ suggested there was air trapped in the abdomen.",
+      "options": [
+        "percussion",
+        "palpation",
+        "auscultation",
+        "inspection"
+      ],
+      "answerIndex": 0,
+      "hint": "percussion = القَرْع — لاحظ عبارة \"air trapped in the abdomen\"، صوت القَرْع الأجوف يدل على وجود هواء محتبس، وهذا ما يكتشفه الطرق الخفيف.",
+      "feedback": {
+        "correct": "أحسنت ✓ percussion = القَرْع. صوت القَرْع الأجوف يدل على وجود هواء محتبس، وهذا ما يكتشفه الطرق الخفيف.",
+        "incorrect": "الإجابة الصحيحة هي percussion (القَرْع). أمّا palpation تعني «الجَسّ»، و auscultation تعني «التسمّع»، و inspection تعني «الفحص بالنظر» — وكلها لا تعتمد على إصدار صوت بالطرق الخفيف على الجسم."
+      }
+    },
+    {
+      "id": "q10",
+      "prompt": "The psychiatrist noted the patient's flat ___, with almost no visible emotion during the session.",
+      "options": [
+        "affect",
+        "body language",
+        "status",
+        "rapport"
+      ],
+      "answerIndex": 0,
+      "hint": "affect = التعبير الانفعالي — لاحظ عبارة \"with almost no visible emotion\"، التعبير الانفعالي الظاهر على المريض هو ما يصفه المصطلح هنا.",
+      "feedback": {
+        "correct": "أحسنت ✓ affect = التعبير الانفعالي. التعبير الانفعالي الظاهر على المريض هو ما يصفه المصطلح هنا.",
+        "incorrect": "الإجابة الصحيحة هي affect (التعبير الانفعالي). أمّا body language تعني «لغة الجسد»، و status تعني «الحالة»، و rapport تعني «علاقة وُدّية» — وكلها لا تصف تحديداً التعبير الظاهر عن المشاعر في سياق سريري."
+      }
+    },
+    {
+      "id": "q11",
+      "prompt": "A blow to the lower back can sometimes injure the ___, causing blood in the urine.",
+      "options": [
+        "kidney",
+        "bladder",
+        "liver",
+        "spleen"
+      ],
+      "answerIndex": 0,
+      "hint": "kidney = كُلية — لاحظ عبارة \"causing blood in the urine\"، الكلية تقع في أسفل الظهر ويمكن أن تتأثر بضربة هناك.",
+      "feedback": {
+        "correct": "أحسنت ✓ kidney = كُلية. الكلية تقع في أسفل الظهر ويمكن أن تتأثر بضربة هناك.",
+        "incorrect": "الإجابة الصحيحة هي kidney (كُلية). أمّا bladder تعني «مثانة»، و liver تعني «كبد»، و spleen تعني «طحال» — وكلها أعضاء أخرى لا ترتبط مباشرة بوجود دم في البول من ضربة في أسفل الظهر."
+      }
+    },
+    {
+      "id": "q12",
+      "prompt": "The results of the tissue sample were summarized in a detailed ___.",
+      "options": [
+        "pathology report",
+        "urinalysis",
+        "biopsy",
+        "assessment"
+      ],
+      "answerIndex": 0,
+      "hint": "pathology report = تقرير علم الأمراض — لاحظ عبارة \"tissue sample\"، تقرير علم الأمراض يُلخّص نتائج فحص عينة الأنسجة.",
+      "feedback": {
+        "correct": "أحسنت ✓ pathology report = تقرير علم الأمراض. تقرير علم الأمراض يُلخّص نتائج فحص عينة الأنسجة.",
+        "incorrect": "الإجابة الصحيحة هي pathology report (تقرير علم الأمراض). أمّا urinalysis تعني «تحليل البول»، و biopsy تعني «خَزعة»، و assessment تعني «تقييم» — وكلها لا تصف تحديداً تقريراً مكتوباً يشرح نتائج فحص الأنسجة."
+      }
+    },
+    {
+      "id": "q13",
+      "prompt": "Long-term use of certain painkillers can slowly cause ___ damage.",
+      "options": [
+        "renal",
+        "cardiac",
+        "respiratory",
+        "hepatic"
+      ],
+      "answerIndex": 0,
+      "hint": "renal = كُلوي — لاحظ عبارة \"Long-term use of certain painkillers\"، بعض المسكنات على المدى الطويل تضر بالكلى تحديداً.",
+      "feedback": {
+        "correct": "أحسنت ✓ renal = كُلوي. بعض المسكنات على المدى الطويل تضر بالكلى تحديداً.",
+        "incorrect": "الإجابة الصحيحة هي renal (كُلوي). أمّا cardiac تعني «قلبي»، و respiratory تعني «تنفّسي»، و hepatic تعني «كبدي» — وكلها تصف أعضاء أخرى غير الكلى."
+      }
+    },
+    {
+      "id": "q14",
+      "prompt": "Years of uncontrolled diabetes had gradually led to ___, damaging his kidneys permanently.",
+      "options": [
+        "chronic kidney disease",
+        "urinalysis",
+        "biopsy",
+        "albumin"
+      ],
+      "answerIndex": 0,
+      "hint": "chronic kidney disease = مرض الكلى المزمن — لاحظ عبارة \"damaging his kidneys permanently\"، السكري غير المنضبط لسنوات طويلة سبب تلفاً دائماً في الكلى.",
+      "feedback": {
+        "correct": "أحسنت ✓ chronic kidney disease = مرض الكلى المزمن. السكري غير المنضبط لسنوات طويلة سبب تلفاً دائماً في الكلى.",
+        "incorrect": "الإجابة الصحيحة هي chronic kidney disease (مرض الكلى المزمن). أمّا urinalysis تعني «تحليل البول»، و biopsy تعني «خَزعة»، و albumin تعني «الألبومين» — وكلها لا تصف حالة تلف طويل الأمد في وظيفة الكلى."
+      }
+    },
+    {
+      "id": "q15",
+      "prompt": "The gym trainer explained how ___ supplements are stored and used by muscle cells for quick energy.",
+      "options": [
+        "creatine",
+        "albumin",
+        "gel",
+        "feedback"
+      ],
+      "answerIndex": 0,
+      "hint": "creatine = الكرياتين — لاحظ عبارة \"quick energy\"، الكرياتين يُستخدم من خلايا العضلات لإنتاج طاقة سريعة.",
+      "feedback": {
+        "correct": "أحسنت ✓ creatine = الكرياتين. الكرياتين يُستخدم من خلايا العضلات لإنتاج طاقة سريعة.",
+        "incorrect": "الإجابة الصحيحة هي creatine (الكرياتين). أمّا albumin تعني «الألبومين»، و gel تعني «جِل»، و feedback تعني «تغذية راجعة» — وكلها ليست المادة المخزنة في العضلات للطاقة السريعة."
+      }
+    },
+    {
+      "id": "q16",
+      "prompt": "A high result on the ___ can suggest that the kidneys aren't clearing waste efficiently.",
+      "options": [
+        "blood urea nitrogen test",
+        "urinalysis",
+        "glomerular filtration rate test",
+        "biopsy"
+      ],
+      "answerIndex": 0,
+      "hint": "blood urea nitrogen test = اختبار نيتروجين يوريا الدم — لاحظ عبارة \"clearing waste efficiently\"، هذا الاختبار يقيس مستوى نيتروجين اليوريا في الدم لتقييم وظيفة الكلى.",
+      "feedback": {
+        "correct": "أحسنت ✓ blood urea nitrogen test = اختبار نيتروجين يوريا الدم. هذا الاختبار يقيس مستوى نيتروجين اليوريا في الدم لتقييم وظيفة الكلى.",
+        "incorrect": "الإجابة الصحيحة هي blood urea nitrogen test (اختبار نيتروجين يوريا الدم). أمّا urinalysis تعني «تحليل البول»، و glomerular filtration rate test تعني «اختبار معدّل الترشيح الكُبيبي»، و biopsy تعني «خَزعة» — وكلها فحوصات أخرى لا تقيس تحديداً نيتروجين اليوريا في الدم."
+      }
+    },
+    {
+      "id": "q17",
+      "prompt": "Dental clinics rely on ___ to spot cavities hidden between the teeth.",
+      "options": [
+        "radiography",
+        "auscultation",
+        "palpation",
+        "percussion"
+      ],
+      "answerIndex": 0,
+      "hint": "radiography = التصوير بالأشعة السينية — لاحظ عبارة \"cavities hidden between the teeth\"، التصوير بالأشعة السينية يكشف التسوس المخفي بين الأسنان.",
+      "feedback": {
+        "correct": "أحسنت ✓ radiography = التصوير بالأشعة السينية. التصوير بالأشعة السينية يكشف التسوس المخفي بين الأسنان.",
+        "incorrect": "الإجابة الصحيحة هي radiography (التصوير بالأشعة السينية). أمّا auscultation تعني «التسمّع»، و palpation تعني «الجَسّ»، و percussion تعني «القَرْع» — وكلها تقنيات فحص لا تعتمد على الأشعة لإنتاج صورة."
+      }
+    },
+    {
+      "id": "q18",
+      "prompt": "Doctors ordered a ___ to get a detailed cross-sectional image of his brain after the accident.",
+      "options": [
+        "CT scan",
+        "x-ray",
+        "ultrasound",
+        "ECG"
+      ],
+      "answerIndex": 0,
+      "hint": "CT scan = الأشعة المقطعية — لاحظ عبارة \"cross-sectional image of his brain\"، الأشعة المقطعية تنتج صوراً مقطعية تفصيلية للدماغ.",
+      "feedback": {
+        "correct": "أحسنت ✓ CT scan = الأشعة المقطعية. الأشعة المقطعية تنتج صوراً مقطعية تفصيلية للدماغ.",
+        "incorrect": "الإجابة الصحيحة هي CT scan (الأشعة المقطعية). أمّا x-ray تعني «أشعة سينية»، و ultrasound تعني «الموجات فوق الصوتية»، و ECG تعني «تخطيط كهربية القلب» — وكلها فحوصات أخرى لا تُنتج صوراً مقطعية تفصيلية بهذه الدقة."
+      }
+    },
+    {
+      "id": "q19",
+      "prompt": "Advances in ___ now allow doctors to detect tumors when they are still very small.",
+      "options": [
+        "medical imaging",
+        "medical record",
+        "health education",
+        "health literacy"
+      ],
+      "answerIndex": 0,
+      "hint": "medical imaging = التصوير الطبي — لاحظ عبارة \"detect tumors when they are still very small\"، تطور التصوير الطبي يتيح اكتشاف الأورام في مراحلها المبكرة.",
+      "feedback": {
+        "correct": "أحسنت ✓ medical imaging = التصوير الطبي. تطور التصوير الطبي يتيح اكتشاف الأورام في مراحلها المبكرة.",
+        "incorrect": "الإجابة الصحيحة هي medical imaging (التصوير الطبي). أمّا medical record تعني «السجل الطبي»، و health education تعني «التثقيف الصحي»، و health literacy تعني «الثقافة الصحية» — وكلها لا تصف تقنيات تصوير داخل الجسم للكشف المبكر عن الأورام."
+      }
+    },
+    {
+      "id": "q20",
+      "prompt": "An ___ uses magnetic fields, not radiation, to create detailed images of soft tissue.",
+      "options": [
+        "MRI",
+        "x-ray",
+        "CT scan",
+        "radiography"
+      ],
+      "answerIndex": 0,
+      "hint": "MRI = التصوير بالرنين المغناطيسي — لاحظ عبارة \"not radiation\"، الرنين المغناطيسي يعتمد على المجال المغناطيسي بدلاً من الإشعاع.",
+      "feedback": {
+        "correct": "أحسنت ✓ MRI = التصوير بالرنين المغناطيسي. الرنين المغناطيسي يعتمد على المجال المغناطيسي بدلاً من الإشعاع.",
+        "incorrect": "الإجابة الصحيحة هي MRI (التصوير بالرنين المغناطيسي). أمّا x-ray تعني «أشعة سينية»، و CT scan تعني «الأشعة المقطعية»، و radiography تعني «التصوير بالأشعة السينية» — وكلها فحوصات تعتمد على الإشعاع، بعكس ما تصفه الجملة."
+      }
+    },
+    {
+      "id": "q21",
+      "prompt": "After complaining of chest pain, he was immediately connected to an ___ machine.",
+      "options": [
+        "ECG",
+        "MRI",
+        "CT scan",
+        "x-ray"
+      ],
+      "answerIndex": 0,
+      "hint": "ECG = تخطيط كهربية القلب — لاحظ عبارة \"complaining of chest pain\"، ألم الصدر يستدعي فوراً تخطيط كهربية القلب للتحقق من نشاطه.",
+      "feedback": {
+        "correct": "أحسنت ✓ ECG = تخطيط كهربية القلب. ألم الصدر يستدعي فوراً تخطيط كهربية القلب للتحقق من نشاطه.",
+        "incorrect": "الإجابة الصحيحة هي ECG (تخطيط كهربية القلب). أمّا MRI تعني «التصوير بالرنين المغناطيسي»، و CT scan تعني «الأشعة المقطعية»، و x-ray تعني «أشعة سينية» — وكلها لا تُستخدم كأول إجراء فوري لفحص ألم الصدر."
+      }
+    },
+    {
+      "id": "q22",
+      "prompt": "Dr. Ahmed practices ___, treating patients of every age from infants to grandparents.",
+      "options": [
+        "family medicine",
+        "pediatrics",
+        "geriatrics",
+        "radiography"
+      ],
+      "answerIndex": 0,
+      "hint": "family medicine = طب الأسرة — لاحظ عبارة \"from infants to grandparents\"، طب الأسرة يقدم رعاية طبية لجميع الأعمار ضمن العائلة الواحدة.",
+      "feedback": {
+        "correct": "أحسنت ✓ family medicine = طب الأسرة. طب الأسرة يقدم رعاية طبية لجميع الأعمار ضمن العائلة الواحدة.",
+        "incorrect": "الإجابة الصحيحة هي family medicine (طب الأسرة). أمّا pediatrics تعني «طب الأطفال»، و geriatrics تعني «طب الشيخوخة»، و radiography تعني «التصوير بالأشعة السينية» — وكلها تخصصات محددة بفئة عمرية واحدة، بعكس طب الأسرة."
+      }
+    },
+    {
+      "id": "q23",
+      "prompt": "Only a licensed ___ may write prescriptions for controlled medications.",
+      "options": [
+        "practitioner",
+        "layperson",
+        "trainee",
+        "volunteer"
+      ],
+      "answerIndex": 0,
+      "hint": "practitioner = مُمارِس طبي — لاحظ عبارة \"write prescriptions\"، المُمارس الطبي المرخّص هو المخوّل بكتابة الوصفات الطبية.",
+      "feedback": {
+        "correct": "أحسنت ✓ practitioner = مُمارِس طبي. المُمارس الطبي المرخّص هو المخوّل بكتابة الوصفات الطبية.",
+        "incorrect": "الإجابة الصحيحة هي practitioner (مُمارِس طبي). أمّا layperson تعني «شخص غير مختص»، و trainee تعني «متدرّب»، و volunteer تعني «متطوّع» — وكلها لا تصف شخصاً مؤهلاً رسمياً لكتابة وصفات دوائية."
+      }
+    },
+    {
+      "id": "q24",
+      "prompt": "The clinic runs free ___ sessions to teach the community about healthy eating habits.",
+      "options": [
+        "health education",
+        "medical record",
+        "assessment",
+        "budget"
+      ],
+      "answerIndex": 0,
+      "hint": "health education = التثقيف الصحي — لاحظ عبارة \"teach the community about healthy eating habits\"، التثقيف الصحي يهدف لتعليم الناس كيفية الحفاظ على صحتهم.",
+      "feedback": {
+        "correct": "أحسنت ✓ health education = التثقيف الصحي. التثقيف الصحي يهدف لتعليم الناس كيفية الحفاظ على صحتهم.",
+        "incorrect": "الإجابة الصحيحة هي health education (التثقيف الصحي). أمّا medical record تعني «السجل الطبي»، و assessment تعني «تقييم»، و budget تعني «ميزانية» — وكلها لا تصف عملية تعليم الناس عادات صحية سليمة."
+      }
+    },
+    {
+      "id": "q25",
+      "prompt": "Before the surgery, the team took time to ___ the family on what to expect during recovery.",
+      "options": [
+        "counsel",
+        "refer",
+        "document",
+        "evaluate"
+      ],
+      "answerIndex": 0,
+      "hint": "counsel = يُرشِد — لاحظ عبارة \"what to expect during recovery\"، إرشاد العائلة حول مسار التعافي يصف عملية counsel.",
+      "feedback": {
+        "correct": "أحسنت ✓ counsel = يُرشِد. إرشاد العائلة حول مسار التعافي يصف عملية counsel.",
+        "incorrect": "الإجابة الصحيحة هي counsel (يُرشِد). أمّا refer تعني «يُحوّل»، و document تعني «يُوثّق»، و evaluate تعني «يُقيّم» — وكلها لا تصف تقديم إرشاد شخصي مباشر حول موقف معين."
+      }
+    },
+    {
+      "id": "q26",
+      "prompt": "The doctor did not prescribe medicine, but she did ___ him to drink more water and rest.",
+      "options": [
+        "advise",
+        "refer",
+        "document",
+        "feed"
+      ],
+      "answerIndex": 0,
+      "hint": "advise = يَنصح — لاحظ عبارة \"drink more water and rest\"، تقديم توصية بشرب الماء والراحة دون وصف دواء هو تعريف advise.",
+      "feedback": {
+        "correct": "أحسنت ✓ advise = يَنصح. تقديم توصية بشرب الماء والراحة دون وصف دواء هو تعريف advise.",
+        "incorrect": "الإجابة الصحيحة هي advise (يَنصح). أمّا refer تعني «يُحوّل»، و document تعني «يُوثّق»، و feed تعني «يُغذّي» — وكلها لا تصف تقديم توصية أو نصيحة بسيطة للمريض."
+      }
+    },
+    {
+      "id": "q27",
+      "prompt": "Doctors are increasingly concerned about rising rates of childhood ___ linked to sugary drinks.",
+      "options": [
+        "obesity",
+        "asthma",
+        "jaundice",
+        "incontinence"
+      ],
+      "answerIndex": 0,
+      "hint": "obesity = السِّمنة — لاحظ عبارة \"sugary drinks\"، ارتفاع معدلات السمنة عند الأطفال يرتبط بالإفراط في المشروبات السكرية.",
+      "feedback": {
+        "correct": "أحسنت ✓ obesity = السِّمنة. ارتفاع معدلات السمنة عند الأطفال يرتبط بالإفراط في المشروبات السكرية.",
+        "incorrect": "الإجابة الصحيحة هي obesity (السِّمنة). أمّا asthma تعني «الرَّبْو»، و jaundice تعني «اليَرَقان»، و incontinence تعني «سَلَس» — وكلها لا ترتبط مباشرة باستهلاك المشروبات السكرية بهذا الشكل."
+      }
+    },
+    {
+      "id": "q28",
+      "prompt": "The ___ slept most of the day, waking only to feed every few hours.",
+      "options": [
+        "infant",
+        "juvenile",
+        "teenager",
+        "undergraduate"
+      ],
+      "answerIndex": 0,
+      "hint": "infant = رضيع — لاحظ عبارة \"waking only to feed every few hours\"، الرضيع ينام معظم اليوم ويستيقظ للرضاعة فقط.",
+      "feedback": {
+        "correct": "أحسنت ✓ infant = رضيع. الرضيع ينام معظم اليوم ويستيقظ للرضاعة فقط.",
+        "incorrect": "الإجابة الصحيحة هي infant (رضيع). أمّا juvenile تعني «حَدَث»، و teenager تعني «مُراهِق»، و undergraduate تعني «طالب جامعي» — وكلها لا تصف طفلاً صغيراً جداً بهذا النمط من النوم والرضاعة."
+      }
+    },
+    {
+      "id": "q29",
+      "prompt": "Nearly half of all newborns develop mild ___ in their first week of life.",
+      "options": [
+        "jaundice",
+        "asthma",
+        "obesity",
+        "dizziness"
+      ],
+      "answerIndex": 0,
+      "hint": "jaundice = اليَرَقان — لاحظ عبارة \"first week of life\"، اليَرَقان شائع بشكل خفيف لدى كثير من المواليد في أسبوعهم الأول.",
+      "feedback": {
+        "correct": "أحسنت ✓ jaundice = اليَرَقان. اليَرَقان شائع بشكل خفيف لدى كثير من المواليد في أسبوعهم الأول.",
+        "incorrect": "الإجابة الصحيحة هي jaundice (اليَرَقان). أمّا asthma تعني «الرَّبْو»، و obesity تعني «السِّمنة»، و dizziness تعني «دُوار» — وكلها ليست الحالة الشائعة بشكل خفيف لدى المواليد الجدد."
+      }
+    },
+    {
+      "id": "q30",
+      "prompt": "High levels of ___ in the blood can cause a newborn's skin to look yellow.",
+      "options": [
+        "bilirubin",
+        "albumin",
+        "urine",
+        "gel"
+      ],
+      "answerIndex": 0,
+      "hint": "bilirubin = البيليروبين — لاحظ عبارة \"cause a newborn's skin to look yellow\"، البيليروبين مادة صفراء ترتفع فتسبب اصفرار الجلد عند الرضع.",
+      "feedback": {
+        "correct": "أحسنت ✓ bilirubin = البيليروبين. البيليروبين مادة صفراء ترتفع فتسبب اصفرار الجلد عند الرضع.",
+        "incorrect": "الإجابة الصحيحة هي bilirubin (البيليروبين). أمّا albumin تعني «الألبومين»، و urine تعني «البول»، و gel تعني «جِل» — وكلها لا تصف المادة الصفراء المسؤولة عن اصفرار جلد الرضيع."
+      }
+    },
+    {
+      "id": "q31",
+      "prompt": "Bringing your child in for a yearly ___ helps catch growth or vision issues early.",
+      "options": [
+        "check up",
+        "biopsy",
+        "surgery",
+        "assessment"
+      ],
+      "answerIndex": 0,
+      "hint": "check up = فحص دوري — لاحظ عبارة \"catch growth or vision issues early\"، الفحص الدوري السنوي يساعد على اكتشاف مشاكل النمو أو النظر مبكراً.",
+      "feedback": {
+        "correct": "أحسنت ✓ check up = فحص دوري. الفحص الدوري السنوي يساعد على اكتشاف مشاكل النمو أو النظر مبكراً.",
+        "incorrect": "الإجابة الصحيحة هي check up (فحص دوري). أمّا biopsy تعني «خَزعة»، و surgery تعني «جراحة»، و assessment تعني «تقييم» — وكلها لا تصف الفحص الروتيني الذي يُجرى سنوياً للاطمئنان."
+      }
+    },
+    {
+      "id": "q32",
+      "prompt": "After years in family medicine, he shifted his focus to ___, caring only for older adults.",
+      "options": [
+        "geriatrics",
+        "pediatrics",
+        "family medicine",
+        "primary care"
+      ],
+      "answerIndex": 0,
+      "hint": "geriatrics = طب الشيخوخة — لاحظ عبارة \"caring only for older adults\"، طب الشيخوخة يركز تحديداً على رعاية كبار السن.",
+      "feedback": {
+        "correct": "أحسنت ✓ geriatrics = طب الشيخوخة. طب الشيخوخة يركز تحديداً على رعاية كبار السن.",
+        "incorrect": "الإجابة الصحيحة هي geriatrics (طب الشيخوخة). أمّا pediatrics تعني «طب الأطفال»، و family medicine تعني «طب الأسرة»، و primary care تعني «الرعاية الأولية» — وكلها لا تصف التخصص الطبي الموجه تحديداً لكبار السن."
+      }
+    },
+    {
+      "id": "q33",
+      "prompt": "Reviewing an elderly patient's full medication list helps doctors catch dangerous ___.",
+      "options": [
+        "polypharmacy",
+        "drug interaction",
+        "bed sores",
+        "dizziness"
+      ],
+      "answerIndex": 0,
+      "hint": "polypharmacy = تعدّد الأدوية — لاحظ عبارة \"full medication list\"، مراجعة قائمة الأدوية الكاملة تكشف مخاطر تعدد الأدوية.",
+      "feedback": {
+        "correct": "أحسنت ✓ polypharmacy = تعدّد الأدوية. مراجعة قائمة الأدوية الكاملة تكشف مخاطر تعدد الأدوية.",
+        "incorrect": "الإجابة الصحيحة هي polypharmacy (تعدّد الأدوية). أمّا drug interaction تعني «تداخل دوائي»، و bed sores تعني «قُرَح الفِراش»، و dizziness تعني «دُوار» — وكلها لا تصف تحديداً استخدام عدد كبير من الأدوية معاً."
+      }
+    },
+    {
+      "id": "q34",
+      "prompt": "After weeks lying in the same position, the patient developed painful ___ on his back.",
+      "options": [
+        "bed sores",
+        "dizziness",
+        "incontinence",
+        "hearing loss"
+      ],
+      "answerIndex": 0,
+      "hint": "bed sores = قُرَح الفِراش — لاحظ عبارة \"lying in the same position\"، قُرَح الفِراش تحدث نتيجة الضغط المستمر من البقاء في وضعية واحدة.",
+      "feedback": {
+        "correct": "أحسنت ✓ bed sores = قُرَح الفِراش. قُرَح الفِراش تحدث نتيجة الضغط المستمر من البقاء في وضعية واحدة.",
+        "incorrect": "الإجابة الصحيحة هي bed sores (قُرَح الفِراش). أمّا dizziness تعني «دُوار»، و incontinence تعني «سَلَس»، و hearing loss تعني «فقدان السمع» — وكلها لا تصف إصابات الجلد الناتجة عن ضغط مستمر من البقاء في وضعية واحدة."
+      }
+    },
+    {
+      "id": "q35",
+      "prompt": "Special absorbent products can help patients manage ___ with dignity.",
+      "options": [
+        "incontinence",
+        "dizziness",
+        "hearing loss",
+        "exhaustion"
+      ],
+      "answerIndex": 0,
+      "hint": "incontinence = سَلَس — لاحظ عبارة \"absorbent products\"، المنتجات الماصة تساعد في التعامل مع السَلَس.",
+      "feedback": {
+        "correct": "أحسنت ✓ incontinence = سَلَس. المنتجات الماصة تساعد في التعامل مع السَلَس.",
+        "incorrect": "الإجابة الصحيحة هي incontinence (سَلَس). أمّا dizziness تعني «دُوار»، و hearing loss تعني «فقدان السمع»، و exhaustion تعني «إنهاك» — وكلها لا تصف فقدان القدرة على ضبط البول أو البراز."
+      }
+    },
+    {
+      "id": "q36",
+      "prompt": "Standing up too quickly gave her a wave of ___ and she had to sit back down.",
+      "options": [
+        "dizziness",
+        "incontinence",
+        "hearing loss",
+        "exhaustion"
+      ],
+      "answerIndex": 0,
+      "hint": "dizziness = دُوار — لاحظ عبارة \"had to sit back down\"، الدُوار يسبب شعوراً بعدم الاتزان يجبر الشخص على الجلوس.",
+      "feedback": {
+        "correct": "أحسنت ✓ dizziness = دُوار. الدُوار يسبب شعوراً بعدم الاتزان يجبر الشخص على الجلوس.",
+        "incorrect": "الإجابة الصحيحة هي dizziness (دُوار). أمّا incontinence تعني «سَلَس»، و hearing loss تعني «فقدان السمع»، و exhaustion تعني «إنهاك» — وكلها لا تصف شعوراً مفاجئاً بعدم الثبات أو الدوخة."
+      }
+    },
+    {
+      "id": "q37",
+      "prompt": "With advanced dementia and no family able to provide daily care, he was placed in a ___.",
+      "options": [
+        "nursing home",
+        "assisted living",
+        "medical school",
+        "urgent care"
+      ],
+      "answerIndex": 0,
+      "hint": "nursing home = دار رعاية — لاحظ عبارة \"advanced dementia\"، الخرف المتقدم يستدعي رعاية طبية مكثفة تُقدَّم في دار الرعاية.",
+      "feedback": {
+        "correct": "أحسنت ✓ nursing home = دار رعاية. الخرف المتقدم يستدعي رعاية طبية مكثفة تُقدَّم في دار الرعاية.",
+        "incorrect": "الإجابة الصحيحة هي nursing home (دار رعاية). أمّا assisted living تعني «السكن المُساعَد»، و medical school تعني «كلية الطب»، و urgent care تعني «الرعاية العاجلة» — وكلها لا تصف مكاناً يوفر رعاية طبية مكثفة لحالات متقدمة."
+      }
+    },
+    {
+      "id": "q38",
+      "prompt": "After finishing his bachelor's degree, he was accepted into ___ to become a doctor.",
+      "options": [
+        "medical school",
+        "undergraduate",
+        "fellowship",
+        "residency"
+      ],
+      "answerIndex": 0,
+      "hint": "medical school = كلية الطب — لاحظ عبارة \"to become a doctor\"، كلية الطب هي المرحلة الدراسية التي تؤهل الشخص ليصبح طبيباً.",
+      "feedback": {
+        "correct": "أحسنت ✓ medical school = كلية الطب. كلية الطب هي المرحلة الدراسية التي تؤهل الشخص ليصبح طبيباً.",
+        "incorrect": "الإجابة الصحيحة هي medical school (كلية الطب). أمّا undergraduate تعني «طالب جامعي»، و fellowship تعني «الزمالة»، و residency تعني «الإقامة» — وكلها لا تصف المرحلة الدراسية المتخصصة لتأهيل الأطباء."
+      }
+    },
+    {
+      "id": "q39",
+      "prompt": "A ___ typically takes about four years of full-time study to complete.",
+      "options": [
+        "bachelor's degree",
+        "medical degree",
+        "fellowship",
+        "residency"
+      ],
+      "answerIndex": 0,
+      "hint": "bachelor's degree = درجة البكالوريوس — لاحظ عبارة \"four years of full-time study\"، درجة البكالوريوس تستغرق عادة أربع سنوات دراسية.",
+      "feedback": {
+        "correct": "أحسنت ✓ bachelor's degree = درجة البكالوريوس. درجة البكالوريوس تستغرق عادة أربع سنوات دراسية.",
+        "incorrect": "الإجابة الصحيحة هي bachelor's degree (درجة البكالوريوس). أمّا medical degree تعني «شهادة طبية»، و fellowship تعني «الزمالة»، و residency تعني «الإقامة» — وكلها لا تصف الشهادة الجامعية الأولى التي تستغرق أربع سنوات عادة."
+      }
+    },
+    {
+      "id": "q40",
+      "prompt": "After passing the final exam, she received her medical ___ to practice legally.",
+      "options": [
+        "license",
+        "prerequisite",
+        "transcript",
+        "diploma"
+      ],
+      "answerIndex": 0,
+      "hint": "license = رُخصة — لاحظ عبارة \"to practice legally\"، الرخصة هي التصريح الرسمي الذي يسمح بمزاولة المهنة قانونياً.",
+      "feedback": {
+        "correct": "أحسنت ✓ license = رُخصة. الرخصة هي التصريح الرسمي الذي يسمح بمزاولة المهنة قانونياً.",
+        "incorrect": "الإجابة الصحيحة هي license (رُخصة). أمّا prerequisite تعني «متطلّب سابق»، و transcript تعني «كشف درجات»، و diploma تعني «دبلوم» — وكلها لا تصف التصريح الرسمي القانوني لمزاولة المهنة."
+      }
+    },
+    {
+      "id": "q41",
+      "prompt": "During her surgical ___, she worked long hospital shifts under senior doctors' supervision.",
+      "options": [
+        "residency",
+        "fellowship",
+        "undergraduate",
+        "foundation program"
+      ],
+      "answerIndex": 0,
+      "hint": "residency = الإقامة — لاحظ عبارة \"under senior doctors' supervision\"، الإقامة تتضمن نوبات عمل طويلة تحت إشراف أطباء كبار.",
+      "feedback": {
+        "correct": "أحسنت ✓ residency = الإقامة. الإقامة تتضمن نوبات عمل طويلة تحت إشراف أطباء كبار.",
+        "incorrect": "الإجابة الصحيحة هي residency (الإقامة). أمّا fellowship تعني «الزمالة»، و undergraduate تعني «طالب جامعي»، و foundation program تعني «برنامج تأسيسي» — وكلها لا تصف مرحلة العمل الطويل تحت إشراف مباشر من أطباء أقدم."
+      }
+    },
+    {
+      "id": "q42",
+      "prompt": "After finishing her residency, she pursued a ___ to specialize further in cardiology.",
+      "options": [
+        "fellowship",
+        "residency",
+        "undergraduate",
+        "foundation program"
+      ],
+      "answerIndex": 0,
+      "hint": "fellowship = الزمالة — لاحظ عبارة \"specialize further in cardiology\"، الزمالة هي تدريب متخصص إضافي بعد الإقامة.",
+      "feedback": {
+        "correct": "أحسنت ✓ fellowship = الزمالة. الزمالة هي تدريب متخصص إضافي بعد الإقامة.",
+        "incorrect": "الإجابة الصحيحة هي fellowship (الزمالة). أمّا residency تعني «الإقامة»، و undergraduate تعني «طالب جامعي»، و foundation program تعني «برنامج تأسيسي» — وكلها لا تصف مرحلة التخصص الإضافي بعد الإقامة."
+      }
+    },
+    {
+      "id": "q43",
+      "prompt": "The report listed every event of the patient's stay in strict ___, from admission to discharge.",
+      "options": [
+        "chronological order",
+        "plan of care",
+        "near miss",
+        "status"
+      ],
+      "answerIndex": 0,
+      "hint": "chronological order = الترتيب الزمني — لاحظ عبارة \"from admission to discharge\"، الترتيب الزمني يرتب الأحداث حسب تسلسل وقوعها من الأقدم للأحدث.",
+      "feedback": {
+        "correct": "أحسنت ✓ chronological order = الترتيب الزمني. الترتيب الزمني يرتب الأحداث حسب تسلسل وقوعها من الأقدم للأحدث.",
+        "incorrect": "الإجابة الصحيحة هي chronological order (الترتيب الزمني). أمّا plan of care تعني «خطة الرعاية»، و near miss تعني «حادث وشيك»، و status تعني «الحالة» — وكلها لا تصف ترتيب الأحداث حسب تسلسلها الزمني من الأقدم للأحدث."
+      }
+    },
+    {
+      "id": "q44",
+      "prompt": "Nurses are required to ___ every medication given, including the time and dosage.",
+      "options": [
+        "document",
+        "evaluate",
+        "refer",
+        "feed"
+      ],
+      "answerIndex": 0,
+      "hint": "document = يُوثّق — لاحظ عبارة \"including the time and dosage\"، توثيق كل دواء يُعطى مع الوقت والجرعة هو المطلوب من الممرضين.",
+      "feedback": {
+        "correct": "أحسنت ✓ document = يُوثّق. توثيق كل دواء يُعطى مع الوقت والجرعة هو المطلوب من الممرضين.",
+        "incorrect": "الإجابة الصحيحة هي document (يُوثّق). أمّا evaluate تعني «يُقيّم»، و refer تعني «يُحوّل»، و feed تعني «يُغذّي» — وكلها لا تصف تسجيل المعلومات كتابياً بشكل رسمي ودقيق."
+      }
+    },
+    {
+      "id": "q45",
+      "prompt": "The nurse almost gave the wrong dosage, but caught the error just in time; it was reported as a ___.",
+      "options": [
+        "near miss",
+        "malpractice",
+        "complaint",
+        "relapse"
+      ],
+      "answerIndex": 0,
+      "hint": "near miss = حادث وشيك — لاحظ عبارة \"caught the error just in time\"، حادث وشيك يصف خطأ كاد أن يقع لكنه لم يسبب ضرراً فعلياً.",
+      "feedback": {
+        "correct": "أحسنت ✓ near miss = حادث وشيك. حادث وشيك يصف خطأ كاد أن يقع لكنه لم يسبب ضرراً فعلياً.",
+        "incorrect": "الإجابة الصحيحة هي near miss (حادث وشيك). أمّا malpractice تعني «سوء الممارسة المهنية»، و complaint تعني «شكوى»، و relapse تعني «انتكاسة» — وكلها لا تصف خطأً كاد أن يقع لكنه اكتُشف في الوقت المناسب."
+      }
+    },
+    {
+      "id": "q46",
+      "prompt": "The doctor tried to avoid medical ___ so the patient could understand his diagnosis clearly.",
+      "options": [
+        "jargon",
+        "rapport",
+        "empathy",
+        "affect"
+      ],
+      "answerIndex": 0,
+      "hint": "jargon = مصطلحات مهنية — لاحظ عبارة \"so the patient could understand his diagnosis clearly\"، تجنّب المصطلحات المهنية المعقدة يسهّل فهم المريض للتشخيص.",
+      "feedback": {
+        "correct": "أحسنت ✓ jargon = مصطلحات مهنية. تجنّب المصطلحات المهنية المعقدة يسهّل فهم المريض للتشخيص.",
+        "incorrect": "الإجابة الصحيحة هي jargon (مصطلحات مهنية). أمّا rapport تعني «علاقة وُدّية»، و empathy تعني «التعاطف»، و affect تعني «التعبير الانفعالي» — وكلها لا تصف المصطلحات التخصصية الصعبة على غير المختصين."
+      }
+    },
+    {
+      "id": "q47",
+      "prompt": "His crossed arms and avoided eye contact were clear ___ signs of discomfort.",
+      "options": [
+        "nonverbal",
+        "verbal",
+        "therapeutic",
+        "legible"
+      ],
+      "answerIndex": 0,
+      "hint": "nonverbal = غير لفظي — لاحظ عبارة \"crossed arms and avoided eye contact\"، تجنب التواصل بالعين وتشابك الذراعين إشارات غير لفظية على الانزعاج.",
+      "feedback": {
+        "correct": "أحسنت ✓ nonverbal = غير لفظي. تجنب التواصل بالعين وتشابك الذراعين إشارات غير لفظية على الانزعاج.",
+        "incorrect": "الإجابة الصحيحة هي nonverbal (غير لفظي). أمّا verbal تعني «لفظي»، و therapeutic تعني «علاجي»، و legible تعني «واضح» — وكلها لا تصف التواصل الذي يحدث دون كلمات منطوقة."
+      }
+    },
+    {
+      "id": "q48",
+      "prompt": "After several visits, the doctor and her young patient had built a warm ___ built on trust.",
+      "options": [
+        "rapport",
+        "jargon",
+        "status",
+        "budget"
+      ],
+      "answerIndex": 0,
+      "hint": "rapport = علاقة وُدّية — لاحظ عبارة \"built on trust\"، العلاقة الودية المبنية على الثقة هي ما تصفه rapport.",
+      "feedback": {
+        "correct": "أحسنت ✓ rapport = علاقة وُدّية. العلاقة الودية المبنية على الثقة هي ما تصفه rapport.",
+        "incorrect": "الإجابة الصحيحة هي rapport (علاقة وُدّية). أمّا jargon تعني «مصطلحات مهنية»، و status تعني «الحالة»، و budget تعني «ميزانية» — وكلها لا تصف علاقة ودية وقائمة على الثقة بين طرفين."
+      }
+    },
+    {
+      "id": "q49",
+      "prompt": "After working three back-to-back night shifts, she felt complete ___.",
+      "options": [
+        "exhaustion",
+        "anxiety",
+        "dizziness",
+        "incontinence"
+      ],
+      "answerIndex": 0,
+      "hint": "exhaustion = إنهاك — لاحظ عبارة \"three back-to-back night shifts\"، العمل لنوبات ليلية متتالية يسبب إنهاكاً شديداً.",
+      "feedback": {
+        "correct": "أحسنت ✓ exhaustion = إنهاك. العمل لنوبات ليلية متتالية يسبب إنهاكاً شديداً.",
+        "incorrect": "الإجابة الصحيحة هي exhaustion (إنهاك). أمّا anxiety تعني «قَلَق»، و dizziness تعني «دُوار»، و incontinence تعني «سَلَس» — وكلها لا تصف الإرهاق الشديد الناتج عن العمل المتواصل."
+      }
+    },
+    {
+      "id": "q50",
+      "prompt": "She worked the night ___, from ten in the evening until six in the morning.",
+      "options": [
+        "shift",
+        "shift change",
+        "caseload",
+        "paperwork"
+      ],
+      "answerIndex": 0,
+      "hint": "shift = مناوبة — لاحظ عبارة \"from ten in the evening until six in the morning\"، المناوبة هي فترة العمل المحددة، وهنا فترة ليلية.",
+      "feedback": {
+        "correct": "أحسنت ✓ shift = مناوبة. المناوبة هي فترة العمل المحددة، وهنا فترة ليلية.",
+        "incorrect": "الإجابة الصحيحة هي shift (مناوبة). أمّا shift change تعني «تغيير المناوبة»، و caseload تعني «عدد الحالات»، و paperwork تعني «أعمال ورقية» — وكلها لا تصف فترة العمل المحددة نفسها."
+      }
+    }
+  ]
+}

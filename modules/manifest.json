@@ -22,6 +22,34 @@
       "title": "Specialties, Care & Communication",
       "description": "التخصصات والرعاية والتواصل مع المريض — اختر الكلمة المناسبة.",
       "count": 12
+    },
+    {
+      "id": "medical114-core-vocabulary-test-1",
+      "file": "medical-vocab-test1.json",
+      "title": "Medical Vocabulary Test 1",
+      "description": "اختبار مفردات المسار الطبي (114 Career Path Medical) — الجزء 1 — اختر الكلمة المناسبة لإكمال الجملة.",
+      "count": 50
+    },
+    {
+      "id": "medical114-core-vocabulary-test-2",
+      "file": "medical-vocab-test2.json",
+      "title": "Medical Vocabulary Test 2",
+      "description": "اختبار مفردات المسار الطبي (114 Career Path Medical) — الجزء 2 — اختر الكلمة المناسبة لإكمال الجملة.",
+      "count": 50
+    },
+    {
+      "id": "medical114-core-vocabulary-test-3",
+      "file": "medical-vocab-test3.json",
+      "title": "Medical Vocabulary Test 3",
+      "description": "اختبار مفردات المسار الطبي (114 Career Path Medical) — الجزء 3 — اختر الكلمة المناسبة لإكمال الجملة.",
+      "count": 50
+    },
+    {
+      "id": "medical114-core-vocabulary-test-4",
+      "file": "medical-vocab-test4.json",
+      "title": "Medical Vocabulary Test 4",
+      "description": "اختبار مفردات المسار الطبي (114 Career Path Medical) — الجزء 4 — اختر الكلمة المناسبة لإكمال الجملة.",
+      "count": 50
     }
   ]
 }
